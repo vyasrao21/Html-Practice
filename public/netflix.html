@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+   <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body{
+            margin: 0;
+            background-image: url('./images/netflixHd.jpg');
+            background-size: cover;
+            
+            height: 100vh;
+        }
+        .bg-shade{
+            height: 100vh;
+            background-color: rgba(0,0,0,0.6);
+            margin: -10px;
+        }
+        header{
+            font-family: Arial;
+            color: white;
+            padding: 50px 150px 50px 150px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand-name{
+            font-size: 50px;
+            font-weight: bold;
+            color: red;
+            text-shadow: 1px 1px 1px white;
+        }
+        .language{
+            background-color: rgba(28,28, 28, 0.6);
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid white;
+        }
+        .btn-signin
+        {
+            background-color: red;
+            padding: 10px;
+            border-radius: 5px;
+            color: white;
+            width: 80px;
+            text-align: center;
+            margin-left: 10px;
+        }
+        .shortcuts
+        {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .article-title
+        {
+            font-size: 60px;
+            color: white;
+            font-weight: bold;
+            padding-bottom: 10px;
+            text-align: center;
+            padding-top: 50px;
+            
+        }
+        .article-subtitle
+        {
+            color: white;
+            font-size: 25px;
+            padding-bottom: 20px;
+            text-align: center;
+        }
+        .form-register
+        {
+            padding-top: 20px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+        .email{
+            border: 1px solid rgb(188, 188, 188);
+            color: white;
+            padding: 10px ;
+            width: 300px;
+            height: 30px;
+            text-align: left;
+        }
+        .main-title {
+        font-size: 18px;
+        color: white;
+        text-align: center;
+       
+}
+        .btn-start
+        {
+            background-color: red;
+            color: white;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            margin-left: 10px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="bg-shade">
+    <header>
+        <div>
+            <span class="brand-name">NETFLIX</span>
+        </div>
+        <div>
+            <div class="shortcuts">
+                <div class="language">
+                    <span class="bi bi-translate"></span>
+                    <span> Language</span>
+                    <span class=" bi bi-caret-down-fill"></span>
+                </div>
+                <div class="btn-signin">Sign In</div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <article>
+            <div class="article-title">Entertainment for <br>  every moment</div>
+            <div class="article-subtitle">Start at $149. Cancel at any time.</div>
+            <main>
+                <div class="main-title">Ready to watch? Enter your email to create or restart your membership.</div>
+                <div class="form-register">
+                    <div class="email">Email address</div>
+                    <div class="btn-start">Get Started <span class="bi bi-chevron-right"></span></div>
+                </div>
+            </main>
+        </article>
+    </section>
+    </div>
+</body>
+</html>

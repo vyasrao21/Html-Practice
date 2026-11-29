@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lumaro-studios</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+<style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body {
+        background-color: black;
+        font-family: Arial, sans-serif;
+        }
+        .brand{
+            background-color: #C62828;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .spans{
+            flex-direction: row;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            background-color: #8E0000;
+            padding: 15px;
+            color: #ffffff;
+        }
+        .card {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            }
+        .avengers{
+            color: white;
+            background-color: #242424;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            width:  600px;
+        }
+        .avengers h2{
+            color: red;
+        }
+        .avengers p{
+            color:white;
+        }
+        .avengers img{
+            width:100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .intersteller{
+             color: white;
+            background-color:#242424;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            width: 600px;
+        }
+       .intersteller img{
+             width:100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-top: 10px;
+       }
+       .intersteller h2{
+        color: red;
+       }
+       .intersteller p{
+        color: white;
+       }
+       main{
+        background-color:#121212;
+        padding-bottom: 30px;
+       }
+       .avengers p::first-letter{
+        color: red;
+        font-size: 40px;
+       }
+       .avengers h4::first-letter{
+        font-size: 30px;
+       }
+       .intersteller p::first-letter{
+        color: red;
+        font-size: 40px;
+       }
+       .intersteller h4::first-letter{
+        font-size: 30px;
+       }
+       .trendmovies{
+        background-color:#303030 ;
+        color: white;
+        margin: 0 20px;
+        padding: 20px;
+       }
+       .trendmovies h1{
+        font-size: 30px;
+        margin-bottom: 20px;
+       }
+       .tmf{
+        background-color: white;
+        color: black;
+        padding: 10px;
+        margin-top:  50px;
+        margin-top: 30px;
+       }
+       .foot{
+        background-color: black;
+        color: #ffffff;
+        text-align: center;    
+        padding: 10px 10px 11px;
+        border-bottom: 2px ;    
+       }
+       .foot h2{
+        font-size:25px;
+        margin-top: 5px ;
+       }
+       .foot p{
+        margin-top: 20px;
+        font-size: 15px;
+        margin-bottom: 10px;
+       }
+       .right{
+        font-size: 20px;
+        gap: 20px;
+       }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <h1>Lumora Studios</h1>
+            <h4>Watch Unlimited Movies Anytime</h4>
+        </div>
+        <nav>
+            <div class="spans">
+              <span>Home</span>
+              <span>Movies</span>
+              <span>Series</span>
+              <span>Contact</span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <div class="avengers">
+                <h1>Avengers: Endgame</h1>
+                <img src="/public/images/avangers-endgame.jpg">
+                <p>Earth's Mightiest Heroes unite for the final battle to save the universe.</p>
+                <h4>⭐⭐⭐⭐⭐</h4>
+                
+            </div>
+            <div class="intersteller">
+                <h1>Interstellar</h1>
+                <img src="/public/images/Interstellar.jpg">
+                <p>A breathtaking journey through space and time to save humanity.</p>
+                <h4>⭐⭐⭐⭐⭐</h4>
+                
+            </div>
+        </div>
+        <div class="trendmovies">
+            <h1>Trending Movies</h1>
+            <div class="right">
+                <p>✔ Avengers</p>
+                <p>✔ Interstellar</p>
+                <p>✔ Batman</p>
+                <p>✔ Spider-Man</p>
+            </div>
+            <div class="tmf">"Movies touch our hearts and inspire our imagination."</div>
+
+        </div>
+    </main>
+    <footer class="foot">
+        <h2>Lumora Studios</h2>
+        <h4>🎬 Entertainment • Adventure • Action 🍿</h4>
+        <p class="copyright">© 2026 Lumora-Studios. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

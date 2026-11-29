@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusNotice</title>
+    <link rel="stylesheet" herf="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        .site-header{
+            background-size: cover;
+            background-color: rgb(82, 82, 112);
+            color:white;
+            
+            text-align: center;
+        }
+        .h
+        {
+         font-size: 30px;
+        }
+        .nav-bar{
+            text-align: center;
+            background-color: rgb(18, 4, 80);
+            color: white;
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 5px 5px;
+            border-radius: 5px;
+            gap:px;
+        }
+        .container{
+            padding: 30p;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="h">CAMPUS NOTICE BOARD</div>
+        <div>Welcome to our College Information Portal</div>
+    </header>
+    <nav class="nav-bar">
+        <div class="c">
+            <span>Home</span>
+            <span>Notices</span>
+            <span>Event</span>
+            <span>Contact</span>
+        </div>
+    </nav>
+    <main class="container" id="home">
+        <section>
+          <div class="section-title">📢 Latest Notices</div>
+
+          <article class="notice-item">
+            <div class="item-title">Exam Registration</div>
+            <div class="item-desc">Exam registration starts from Monday. Students are requested to complete the registration on time.</div>
+          </article>
+
+          <article class="notice-item">
+            <div class="item-title">College Holiday</div>
+            <div class="item-desc">The college will remain closed on Friday due to a public holiday.</div>
+          </article>
+        </section>
+
+        <section>
+            <div class="section-title">🎉 Upcoming Events</div>
+            <article class="notice-item">
+                <div class="item-title">Guest Lecture</div>
+                <div class="item-desc">Date: 10 October 2026</div>
+                <div class="item-desc">Topic: Latest Technologies in Software Development</div>
+            </article>
+            <article class="section-title">
+                <div class="item-title">Sport Day</div>
+                <div class="item-desc">Date: 15 October 2026</div>
+                <div class="item-desc">Annual sports competitions will be conducted on campus.</div>
+            </article>
+        </section>
+        <aside class="links-box">
+            <div class="links-title">🔗 Important Links</div>
+            
+        </aside>
+    </main>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>averacity</title>
+    <link class="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header{
+            display: flex;
+            background-color: rgb(18, 103, 139);
+            justify-content:space-between;
+            padding:30px;
+            
+        }
+        .logo{
+            color: white;
+            font-size: 30px;
+        }
+        .citypluse{
+            color: yellow;
+        }
+        .nav-links{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            font-size: 20px;
+            gap: 20px;
+            padding: 10px;
+            color: white;
+        }
+        .explore-btn{
+            display: inline-block;
+            background-color: #ffcf5c;
+            color: #104e6c;
+            padding: 16px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        .FIRST{
+            text-align: center;
+            background-color: rgb(81, 201, 231);
+            color: white;
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+        h1{
+            color: white;
+            font-weight: bold;
+            font-size: 60px;
+            padding-top: 20px;
+            padding-bottom: 30px;
+        }
+        h2{
+            padding-top: 10px;
+            padding-bottom: 1px;
+
+        }
+       .exp{
+        color: black;
+        padding-bottom: 10px;
+        }
+        .popular-places {
+         text-align: center;
+         padding: 80px 30px;
+        }
+        .places-container {
+         display: flex;
+         justify-content: center;
+         flex-wrap: wrap;
+         gap: 28px;
+        }
+        .place-card {
+         background-color: white;
+         border: 2px solid #fbba07;
+         border-radius: 20px;
+         width: 200px;
+         min-height: 240px;
+         box-shadow: #e1ad1e;
+         color: rgb(0, 0, 0);
+        padding: 30px 25px;
+    }
+    
+    .place-card h5{
+        color:#226dcf;
+        font-weight: bold;
+
+    }
+    .btn-signin{
+        background-color: #e1ad1e;
+        border-radius: 20px;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom: 5px; 
+    }
+    .c2{
+        padding-top: 9px;
+        padding-bottom: 12px;
+    }
+
+    .highlights{
+        background-color: #106b91;
+        color: white;
+        text-align: center;
+        margin: 60px 3%;
+        padding: 20px 40px;
+        border-radius: 20px;
+        font-size: 20px;
+    }
+    .highlights h1{
+        color: #e1ad1e;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    .highlights h2 {
+    color: #ffcf5c;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+    .highlights > p {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+    
+    .stats-container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">AVIRA <span class="citypluse">CITYPULSE</span></div>
+        <div class="nav-links">
+            <span>Home</span>
+            <span>Place</span>
+            <span>Events</span>
+            <span>About</span>
+        </div>
+    
+    </header>
+    <main>
+        <section class="FIRST">
+            <p>WELCOME TO YOUR CITY</p>
+            <h1>DISCOVER THE <br>BEAUTY OF YOUR CITY</h1>
+
+            <p class="exp">Explore historical places, beautiful parks, exciting events and amazing destinations<br> around your city.</p>
+             <div class="explore-btn">EXPLORE NOW</div>
+        </section>
+
+        <section class="popular-places"
+                <h2>POPULAR PLACES</h2>
+            <p class="section-description">Explore the most popular destinations in the city.</p>
+            </div>
+            
+            <div class="places-container" >
+                <div  class="place-card">
+                    <h2>01</h2>
+                    <h5>Historical Places</h5>
+                    <p>Discover ancient<br>monuments and historical<br>buildings that tell the story<br>of our city.</p>
+                    <div class="btn-signin">Explore More</div>
+                </div>
+
+                <div class="place-card">
+                    <h2>02</h2>
+                    <h5>Parks & Gardenss</h5>
+                    <p class="c2">Enjoy peaceful greent<br>spaces, beautiful gardens<br>and relaxing outdoor<br>environments.</p>
+                    <div class="btn-signin">Explore More</div>
+                </div>
+
+                <div class="place-card">
+                    <h2>03</h2>
+                    <h5>Shopping<br>Destinations</h5>
+                    <p>Experience popular<br>shopping streets, markets<br>and modern shopping<br>destinations.</p>
+                    <div class="btn-signin">Explore More</div>
+                </div>
+
+                <div class="place-card">
+                    <h2>04</h2>
+                    <h5>Museums</h5>
+                    <p>Explore art, culture,<br>science and fascinating<br>collections from different<br>periods.</p>
+                    <div class="btn-signin">Explore More</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <h2>CITY HIGHLIGHTS</h2>
+            <p>Discover what makes our city special.</p>
+            <div class="stats-container">
+            <div>
+                <h1>10M+</h1>
+                <p>Population</p>
+            </div>
+            <div>
+                <h1>250M+</h1>
+                <p>Popular Places</p>
+            </div>
+            <div>
+                <h1>100M+</h1>
+                <p>Annual Events</p>
+            </div>
+            <div>
+                <h1>365M+</h1>
+                <p>Day of Culture</p>
+            </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>UPCOMING EVENTS</h2>
+            <P>Be part of the exciting celebrations happening in our city.</P>
+           <div>
+             <article>
+                <h3>DEC 05</h3>
+                <h4>Cultural Festival</h4>
+                <p>Experience traditional<br>performances, art and cultural<br>celebrations.</p>
+                <p>Location: City Convention Hall</p>
+            </article>
+           </div>
+
+            <div>
+             <article>
+                <h3>DEC 12</h3>
+                <h4>Food Festival</h4>
+                <p>Explore different cuisines and<br>enjoy delicious local food.</p>
+                <p>Location: Central Park</p>
+            </article>
+           </div>
+            <div>
+             <article>
+                <h3>DEC 20</h3>
+                <h4>Music Festival</h4>
+                <p>Enjoy live music performances<br>and exciting entertainment.</p>
+                <p>Location: Open Ground</p>
+            </article>
+           </div>
+        </section>
+    </main>
+   <footer>
+        <h2>AVIRA <span>CITYPULSE</span></h2>
+        <p>EXPLORE YOUR CITY - EXPERIENCE ITS BEAUTY</p>
+        <p class="copyright">© 2026 CityPulse. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
